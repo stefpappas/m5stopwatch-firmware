@@ -6,9 +6,9 @@ This repo holds **one file**: the complete custom firmware app image for the **M
 
 ## Ready-to-flash image
 
-`firmware/StopWatch-UserDemo-full-20261227.bin` — 4,802,416 bytes
+`firmware/StopWatch-UserDemo-full-20261227.bin` — 3,835,216 bytes
 
-- sha256: `f6c2245d97a920fff5867b578786d014645de8bd7e6aebe4e7d8db9827c3fe64` (also in `firmware/*.sha256`)
+- sha256: `3fe8f31ff96ef4a820f0c3b364a666424a0f4762a536b92227b6eacb54d2d3cd` (also in `firmware/*.sha256`)
 - Flash the **app partition** at `0x20000` — bootloader, partition table and NVS of the watch stay untouched:
 
 ```bash
@@ -33,9 +33,10 @@ Custom apps:
 | **Metronome** | [m5stopwatch-app-metronome](https://github.com/stefpappas/m5stopwatch-app-metronome) |
 | **Tuner** | [m5stopwatch-app-tuner](https://github.com/stefpappas/m5stopwatch-app-tuner) |
 | **Wi-Fi Test** | [m5stopwatch-app-wifitest](https://github.com/stefpappas/m5stopwatch-app-wifitest) |
-| BPM Tempo, Audio.FFT, FLUX TIME, Gravity Maze, Locksport, Maracas, Medaka, Mini Scale, AudioPlayer, Tamagotchi | (no separate repo yet) |
 
-The image is built **without** the private `app_chat` and `app_voice` apps (they default to a local LAN address).
+The image carries the 8 apps above. It is built **without** the private `app_chat` / `app_voice` apps (they default to a local LAN address)
+and without the remaining custom apps (BPM Tempo, Audio.FFT, FLUX TIME, Gravity Maze, Locksport, Maracas, Medaka, Mini Scale, AudioPlayer, Tamagotchi) —
+those live only in the full local source tree.
 
 ## Only want one app?
 
